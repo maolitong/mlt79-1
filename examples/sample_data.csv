@@ -1,0 +1,1001 @@
+﻿age,income,gender,education_level,city,purchase_amount,is_churned
+39,70990.0,Male,Bachelor,Shenzhen,8119.11,0
+33,63869.0,Male,Bachelor,Shenzhen,5359.59,0
+41,50894.0,Male,Master,Chengdu,5853.42,1
+50,40295.0,Male,High School,Beijing,5893.73,0
+32,60473.0,Female,Bachelor,Beijing,17279.9,0
+32,55902.0,Female,Bachelor,Hangzhou,11325.41,0
+50,63427.0,Male,High School,Shanghai,16411.32,0
+42,59527.0,Female,Bachelor,Guangzhou,13547.62,0
+30,65743.0,Female,High School,Shenzhen,5136.22,0
+40,41971.0,Male,Bachelor,Shenzhen,9820.38,0
+30,69760.0,Male,High School,Chengdu,8285.72,0
+30,52963.0,Female,Bachelor,Other,11110.42,0
+37,81128.0,Female,Bachelor,Shenzhen,10971.79,0
+18,39662.0,Female,Master,Shanghai,11875.52,0
+18,76039.0,Male,High School,Hangzhou,8812.0,0
+29,52968.0,Male,Bachelor,Beijing,6344.65,0
+24,40228.0,Male,Bachelor,Beijing,11371.17,0
+38,42741.0,Male,Master,Hangzhou,2400.38,1
+25,45194.0,Male,Bachelor,Shanghai,10131.24,1
+20,56362.0,Male,Bachelor,Beijing,13038.31,0
+49,57842.0,Female,Master,Beijing,14986.55,0
+32,41394.0,Female,Master,Hangzhou,12153.69,0
+35,49634.0,Male,Bachelor,Guangzhou,14587.46,0
+20,82134.0,Female,Bachelor,Shenzhen,5447.06,0
+29,75913.0,Male,Master,Beijing,19392.72,0
+36,56544.0,Male,PhD,Shenzhen,11963.44,0
+23,50570.0,Male,Master,Shenzhen,10712.52,0
+38,51800.0,Female,Bachelor,Shanghai,4252.13,0
+28,59202.0,Female,High School,Shanghai,12583.2,0
+32,34658.0,Female,Bachelor,Beijing,10245.62,0
+28,46139.0,Male,Master,Chengdu,12824.55,1
+53,24971.0,Female,Bachelor,Guangzhou,3989.93,0
+34,55988.0,Male,Bachelor,Chengdu,3358.55,0
+24,59707.0,Female,Master,Shanghai,8393.21,0
+43,42752.0,Female,Bachelor,Shenzhen,10970.06,0
+22,73609.0,Male,Master,Shenzhen,16589.61,0
+37,31613.0,Female,Bachelor,Shenzhen,5210.96,0
+18,28034.0,Female,Bachelor,Chengdu,1787.88,0
+21,53366.0,Male,Bachelor,Shanghai,8363.72,0
+36,65706.0,Female,Master,Beijing,10989.74,0
+42,75258.0,Male,High School,Shenzhen,21233.21,0
+36,43116.0,Female,High School,Shenzhen,9066.07,0
+33,66180.0,Female,PhD,Guangzhou,8465.3,0
+31,,Female,High School,Beijing,8961.67,0
+20,47410.0,Female,Bachelor,Guangzhou,3153.42,0
+27,63254.0,Female,Bachelor,Shanghai,18542.41,1
+30,59784.0,Male,Bachelor,Shanghai,8370.66,0
+45,26354.0,Female,Bachelor,Guangzhou,4466.13,1
+38,72148.0,Male,High School,Shenzhen,10015.66,0
+18,70701.0,Male,Bachelor,Beijing,15598.62,0
+38,40616.0,Male,Bachelor,Shanghai,8755.11,1
+31,55937.0,Male,Bachelor,Shanghai,12800.1,0
+28,57410.0,Female,High School,Beijing,6719.03,0
+41,53910.0,Male,Bachelor,Shenzhen,6949.92,0
+45,41745.0,Female,High School,Chengdu,3394.4,0
+44,39925.0,Male,High School,Shanghai,8539.06,1
+26,49616.0,Male,High School,Shenzhen,2974.44,0
+31,67590.0,Female,High School,Hangzhou,13478.84,0
+38,58154.0,Male,Master,Hangzhou,15551.77,0
+44,44440.0,Male,High School,Beijing,12119.15,0
+30,61575.0,Female,PhD,Chengdu,9991.13,0
+33,15000.0,Male,PhD,Shanghai,2472.39,0
+23,67231.0,Female,Bachelor,Shanghai,4655.23,0
+23,23904.0,Male,High School,Beijing,5203.69,0
+43,44563.0,Male,Bachelor,Shanghai,11377.6,1
+48,33204.0,Female,Master,Beijing,3691.08,0
+34,30579.0,Male,Bachelor,Beijing,4749.69,0
+45,67412.0,Male,High School,Shanghai,17507.56,0
+38,42984.0,Male,Bachelor,Hangzhou,11574.74,0
+28,55197.0,Male,Master,Hangzhou,6115.55,0
+38,,Female,Master,Shanghai,9250.03,1
+50,57155.0,Male,High School,Hangzhou,5608.24,0
+34,51152.0,Female,Bachelor,Hangzhou,3860.43,1
+50,30755.0,Female,High School,Shenzhen,8543.13,0
+18,64944.0,Male,High School,Beijing,16568.96,0
+43,42593.0,Female,Master,Shenzhen,10222.69,0
+35,,Male,High School,Chengdu,1657.47,0
+32,43578.0,Female,High School,Shenzhen,11370.9,0
+35,72511.0,Male,High School,Shanghai,11566.3,1
+18,62753.0,Female,Master,Guangzhou,8509.23,0
+32,44770.0,Male,Master,Guangzhou,8354.94,1
+38,44761.0,Male,Bachelor,Guangzhou,3260.32,0
+49,45175.0,Female,Master,Beijing,10804.13,0
+29,81151.0,Female,High School,Shanghai,15873.85,0
+26,,Male,Bachelor,Hangzhou,5386.07,0
+29,56450.0,Male,Bachelor,Hangzhou,5478.93,1
+44,65454.0,Female,High School,Beijing,6287.65,0
+38,53581.0,Female,Bachelor,Chengdu,3442.61,0
+29,46114.0,Female,PhD,Shanghai,9082.13,0
+40,47054.0,Female,High School,Shenzhen,12238.14,0
+35,48925.0,Female,High School,Shenzhen,2660.28,0
+44,49441.0,Female,High School,Hangzhou,3077.76,0
+27,60914.0,Male,High School,Chengdu,11768.13,0
+31,50779.0,Male,PhD,Shanghai,12942.24,0
+31,60989.0,Female,Bachelor,Hangzhou,8031.32,0
+20,48789.0,Female,Bachelor,Beijing,6703.78,0
+37,51179.0,Male,Master,Shenzhen,10189.05,0
+37,20026.0,Male,High School,Shenzhen,2374.15,0
+35,63744.0,Female,Bachelor,Shenzhen,3611.23,0
+32,55197.0,Female,Bachelor,Shanghai,12905.45,0
+20,64970.0,Male,Bachelor,Hangzhou,13410.62,0
+30,15000.0,Male,PhD,Beijing,2927.83,0
+31,81325.0,Male,Master,Beijing,19145.62,0
+26,47906.0,Male,Bachelor,Shenzhen,10482.2,0
+33,66622.0,Male,Master,Shanghai,6760.17,0
+39,34401.0,Male,High School,Hangzhou,4751.48,0
+53,59191.0,Female,High School,Shanghai,4825.7,0
+36,34198.0,Male,High School,Beijing,2820.11,0
+37,40643.0,Female,Bachelor,Hangzhou,8902.81,0
+34,78710.0,Female,Bachelor,Guangzhou,20830.6,0
+18,47139.0,Male,Bachelor,Beijing,13702.51,0
+34,53261.0,Female,PhD,Shenzhen,11029.65,0
+35,63051.0,Male,Bachelor,Guangzhou,6054.49,0
+59,57435.0,Female,Bachelor,Guangzhou,4388.76,0
+33,,Male,High School,Shanghai,13231.89,0
+38,55474.0,Female,High School,Hangzhou,10800.18,0
+34,86051.0,Female,Bachelor,Hangzhou,17603.56,0
+23,49135.0,Male,Bachelor,Shenzhen,12056.03,0
+46,53016.0,Male,Master,Beijing,11972.04,0
+42,65759.0,Female,High School,Hangzhou,17006.24,0
+42,66582.0,Female,High School,Shenzhen,4264.81,1
+25,67805.0,Male,Bachelor,Shenzhen,16061.66,0
+49,59580.0,Female,High School,Shanghai,15652.45,0
+20,32854.0,Male,High School,Hangzhou,3992.87,0
+40,74501.0,Female,Master,Shenzhen,15653.54,1
+56,32804.0,Male,High School,Beijing,4216.64,0
+25,54539.0,Female,Bachelor,Shanghai,15788.65,0
+29,38685.0,Male,High School,Hangzhou,2257.5,0
+35,49037.0,Male,High School,Beijing,9559.68,0
+29,54931.0,Male,Bachelor,Chengdu,5033.1,1
+19,54820.0,Male,Master,Shenzhen,12501.98,0
+35,56328.0,Female,Bachelor,Guangzhou,5293.29,0
+24,,Male,Master,Shanghai,8076.9,1
+39,56803.0,Female,High School,Beijing,9860.59,0
+25,46337.0,Male,Master,Chengdu,12914.53,0
+50,64461.0,Male,High School,Shanghai,6634.88,0
+27,67842.0,Male,Bachelor,Shenzhen,5838.48,0
+31,31585.0,Male,Bachelor,Shanghai,7572.32,0
+43,58961.0,Male,PhD,Beijing,10327.31,0
+22,60517.0,Male,Bachelor,Beijing,16820.47,0
+37,45536.0,Male,High School,Guangzhou,3945.86,0
+48,70635.0,Male,High School,Chengdu,14938.03,0
+18,47749.0,Female,Master,Shanghai,5167.39,0
+36,51883.0,Female,Bachelor,Shanghai,4627.45,1
+37,47403.0,Male,Master,Shanghai,10469.3,0
+42,,Male,High School,Guangzhou,9967.29,0
+22,33555.0,Female,Bachelor,Shanghai,8009.81,1
+21,28399.0,Female,High School,Hangzhou,3617.06,0
+40,73917.0,Female,PhD,Guangzhou,11974.03,0
+37,37295.0,Male,Bachelor,Guangzhou,5645.27,0
+37,35129.0,Female,PhD,Beijing,10398.97,0
+38,17699.0,Female,High School,Other,2178.08,0
+28,40415.0,Female,Bachelor,Beijing,4999.51,1
+37,30153.0,Female,Bachelor,Beijing,4180.32,0
+37,74630.0,Male,Bachelor,Shenzhen,14265.41,0
+27,65147.0,Male,Master,Guangzhou,7366.87,0
+53,39677.0,Female,PhD,Shanghai,11062.84,0
+39,83786.0,Female,Master,Shanghai,9754.48,0
+23,64726.0,Male,Master,Shenzhen,17731.94,0
+41,45127.0,Male,High School,Beijing,3423.73,0
+25,15000.0,Male,High School,Hangzhou,3212.11,0
+42,84364.0,Male,PhD,Guangzhou,23347.43,0
+46,29156.0,Female,High School,Shanghai,2687.81,0
+26,25319.0,Female,Master,Shanghai,7395.22,0
+44,65338.0,Male,Master,Shanghai,10664.52,0
+39,86596.0,Male,Bachelor,Shenzhen,24803.59,0
+43,70764.0,Male,PhD,Guangzhou,15511.82,0
+53,58458.0,Male,Bachelor,Shanghai,7330.44,0
+32,58921.0,Female,Bachelor,Guangzhou,5719.79,0
+27,62801.0,Female,High School,Other,7908.77,1
+26,61383.0,Female,Bachelor,Shanghai,4496.57,0
+26,54217.0,Male,High School,Chengdu,4660.87,1
+34,51563.0,Female,Bachelor,Shanghai,3927.3,0
+38,49061.0,Female,Master,Beijing,7640.56,1
+37,38690.0,Female,PhD,Beijing,9629.73,0
+43,45789.0,Male,High School,Shanghai,3907.9,0
+35,24605.0,Male,Bachelor,Beijing,2031.88,1
+49,48524.0,Male,PhD,Beijing,10231.64,0
+32,35171.0,Male,High School,Chengdu,3492.33,0
+62,33446.0,Male,High School,Hangzhou,2488.47,0
+41,52698.0,Male,High School,Shenzhen,4833.05,1
+26,70880.0,Male,Bachelor,Beijing,19912.52,0
+24,63774.0,Female,High School,Beijing,16285.83,0
+39,26442.0,Male,PhD,Beijing,3662.64,0
+32,35155.0,Male,Bachelor,Shenzhen,7521.59,0
+42,64111.0,Female,Bachelor,Chengdu,11816.87,0
+39,35262.0,Female,High School,Shanghai,7732.29,0
+34,46630.0,Female,Bachelor,Beijing,10289.74,0
+26,58250.0,Female,Bachelor,Guangzhou,12068.44,1
+19,35474.0,Female,Master,Shanghai,4133.62,0
+30,51580.0,Female,Master,Shanghai,3081.99,0
+43,29989.0,Male,Bachelor,Guangzhou,4914.95,0
+37,40979.0,Male,PhD,Shenzhen,11176.75,0
+22,54796.0,Male,Master,Beijing,10541.34,0
+36,26105.0,Male,Master,Beijing,6737.64,0
+38,56607.0,Male,High School,Other,16863.57,0
+26,49705.0,Female,High School,Beijing,4518.39,0
+36,58287.0,Female,High School,Beijing,12994.76,0
+35,53358.0,Female,Bachelor,Beijing,11662.64,0
+23,70462.0,Male,Bachelor,Beijing,20785.51,0
+38,51878.0,Female,Bachelor,Shanghai,15376.65,0
+40,43558.0,Female,Master,Hangzhou,9655.49,0
+45,51834.0,Male,Master,Shanghai,5748.58,0
+45,58149.0,Female,PhD,Shanghai,14516.26,0
+21,50732.0,Male,Bachelor,Shenzhen,3894.05,0
+25,50608.0,Male,Bachelor,Guangzhou,12407.81,0
+40,39470.0,Female,High School,Hangzhou,10954.86,0
+40,40056.0,Male,High School,Hangzhou,5836.49,0
+40,28960.0,Male,High School,Beijing,6013.8,0
+70,76243.0,Female,Bachelor,Shenzhen,12010.99,0
+40,31342.0,Female,Bachelor,Shanghai,4997.21,1
+46,39606.0,Male,Master,Other,5053.44,0
+44,,Male,High School,Shanghai,9434.4,0
+41,63423.0,Male,Master,Other,18014.93,0
+31,45575.0,Female,Bachelor,Shenzhen,12997.43,0
+42,68716.0,Male,High School,Beijing,6438.37,0
+27,39897.0,Male,Bachelor,Guangzhou,10719.76,0
+32,54184.0,Female,High School,Other,12698.45,0
+30,37469.0,Female,Bachelor,Hangzhou,4241.84,0
+35,82177.0,Male,Bachelor,Beijing,5491.16,0
+58,32186.0,Female,High School,Shenzhen,3765.74,1
+18,54647.0,Female,High School,Shanghai,15194.71,0
+41,59506.0,Male,Bachelor,Beijing,12394.78,0
+18,56206.0,Male,PhD,Shanghai,12942.2,0
+30,47220.0,Female,Bachelor,Beijing,5396.68,0
+45,48052.0,Male,Master,Hangzhou,11044.61,0
+35,50657.0,Female,Bachelor,Shanghai,2888.99,0
+24,47794.0,Male,PhD,Hangzhou,6874.23,0
+27,64458.0,Male,Master,Beijing,13322.72,0
+41,83157.0,Male,Bachelor,Shanghai,7195.09,0
+27,41637.0,Male,Bachelor,Beijing,10648.7,1
+37,29452.0,Male,Master,Beijing,3203.14,0
+35,48675.0,Male,Bachelor,Beijing,10371.2,0
+28,88695.0,Female,Bachelor,Beijing,13419.49,0
+56,37944.0,Female,High School,Guangzhou,7551.27,0
+41,74586.0,Female,Master,Shanghai,5732.88,0
+18,75165.0,Female,Master,Shanghai,4076.06,1
+36,41696.0,Male,High School,Shanghai,11566.1,0
+28,58534.0,Female,Bachelor,Hangzhou,6872.33,0
+43,74425.0,Male,Bachelor,Chengdu,18972.37,1
+27,44313.0,Female,High School,Shanghai,13286.7,0
+33,46946.0,Female,PhD,Shanghai,4828.76,0
+40,41274.0,Female,High School,Beijing,4799.86,0
+43,34778.0,Female,High School,Chengdu,7502.13,0
+22,40260.0,Female,Bachelor,Beijing,11730.24,0
+31,31640.0,Male,Master,Shanghai,8826.09,0
+30,50511.0,Male,High School,Shanghai,8875.74,0
+28,38450.0,Female,Bachelor,Shanghai,9565.5,0
+52,53506.0,Male,Bachelor,Beijing,4491.1,1
+39,26661.0,Female,High School,Shenzhen,7847.92,0
+22,54963.0,Female,High School,Beijing,15999.09,0
+44,62502.0,Male,Bachelor,Guangzhou,5683.45,0
+56,20093.0,Female,High School,Beijing,2508.73,0
+45,55610.0,Female,PhD,Beijing,4172.9,0
+19,68415.0,Female,Master,Chengdu,8068.14,1
+30,31855.0,Female,PhD,Beijing,8090.82,0
+47,75088.0,Female,High School,Hangzhou,10856.14,0
+27,56285.0,Female,PhD,Guangzhou,4058.11,0
+39,39424.0,Female,Bachelor,Beijing,5344.17,0
+42,49163.0,Male,Bachelor,Chengdu,14520.09,1
+25,,Male,High School,Beijing,12107.99,0
+34,51140.0,Female,High School,Hangzhou,7877.62,0
+18,58081.0,Male,Bachelor,Beijing,5322.23,0
+24,36189.0,Female,Bachelor,Hangzhou,10731.64,0
+32,52540.0,Female,High School,Beijing,13408.85,0
+22,28794.0,Male,Bachelor,Guangzhou,3465.91,0
+51,48331.0,Female,High School,Shenzhen,3263.17,0
+20,36441.0,Female,Bachelor,Chengdu,2337.92,0
+30,38967.0,Male,Bachelor,Chengdu,3121.04,0
+36,68541.0,Male,Master,Hangzhou,13378.66,1
+49,66369.0,Male,Master,Hangzhou,18728.72,1
+20,59137.0,Male,Bachelor,Beijing,10300.83,0
+46,33615.0,Female,Bachelor,Shanghai,8764.65,0
+35,45253.0,Male,Bachelor,Shanghai,7307.08,0
+25,68196.0,Female,Master,Shanghai,15490.44,0
+39,52125.0,Male,Bachelor,Shanghai,12143.47,0
+36,84789.0,Male,High School,Guangzhou,7927.0,0
+28,55899.0,Female,High School,Beijing,7842.85,1
+35,52880.0,Female,Bachelor,Shenzhen,11069.13,1
+31,45363.0,Male,Bachelor,Beijing,3069.9,0
+36,52003.0,Male,Master,Shanghai,7300.44,0
+41,47712.0,Male,High School,Guangzhou,8764.69,0
+50,60621.0,Male,Bachelor,Shenzhen,18129.08,0
+22,64350.0,Female,Master,Shenzhen,10851.56,0
+56,38210.0,Male,Master,Guangzhou,9705.88,0
+18,30031.0,Male,Bachelor,Beijing,4745.4,1
+33,22456.0,Male,Bachelor,Guangzhou,5593.74,0
+40,,Female,Bachelor,Beijing,11457.75,0
+37,33449.0,Female,PhD,Shanghai,9086.38,0
+28,17706.0,Male,High School,Shanghai,2704.34,0
+32,55828.0,Female,PhD,Beijing,11225.68,0
+30,,Male,Bachelor,Shanghai,18134.66,1
+29,49908.0,Male,Bachelor,Chengdu,7703.09,0
+43,62577.0,Female,High School,Chengdu,5386.5,0
+38,51227.0,Female,Bachelor,Shanghai,3759.54,0
+28,48516.0,Female,Bachelor,Beijing,2628.01,0
+43,,Female,High School,Beijing,17119.11,0
+38,45645.0,Male,Bachelor,Shanghai,4980.72,0
+43,54010.0,Female,PhD,Chengdu,5556.37,0
+41,54825.0,Male,Bachelor,Beijing,12829.54,0
+26,39978.0,Female,Master,Shenzhen,5197.3,0
+29,,Male,High School,Beijing,11452.04,0
+42,47375.0,Female,Bachelor,Other,4293.49,0
+41,38663.0,Male,High School,Shanghai,11209.81,0
+34,,Male,Bachelor,Shenzhen,15260.29,0
+36,36522.0,Female,PhD,Shanghai,9712.93,0
+47,50422.0,Male,Bachelor,Guangzhou,7648.69,0
+29,49863.0,Female,High School,Beijing,11996.55,0
+40,66288.0,Male,Bachelor,Beijing,5698.72,0
+32,57120.0,Male,Bachelor,Chengdu,2979.08,0
+32,49624.0,Male,Bachelor,Chengdu,2728.98,0
+45,62266.0,Male,Master,Hangzhou,12244.64,0
+43,70853.0,Female,Master,Guangzhou,11609.17,0
+43,58367.0,Male,Bachelor,Hangzhou,10477.1,0
+48,50155.0,Female,Bachelor,Beijing,2601.33,0
+35,30322.0,Female,High School,Shanghai,4720.28,0
+41,,Male,High School,Shanghai,7808.86,0
+31,45421.0,Female,Bachelor,Guangzhou,7297.95,1
+38,40857.0,Female,Bachelor,Shanghai,9521.92,0
+33,47195.0,Female,Bachelor,Beijing,5109.08,0
+35,50849.0,Male,Bachelor,Guangzhou,12879.31,0
+40,57945.0,Male,High School,Hangzhou,11421.41,0
+26,48942.0,Female,Bachelor,Shanghai,5025.89,0
+55,57297.0,Female,High School,Beijing,6255.69,0
+24,50967.0,Female,High School,Beijing,10550.56,1
+22,,Male,Master,Beijing,5244.45,1
+46,35909.0,Female,High School,Shanghai,5526.64,0
+42,47838.0,Male,Bachelor,Guangzhou,5481.04,0
+41,31854.0,Male,High School,Guangzhou,8497.15,0
+41,58998.0,Male,Master,Shenzhen,12821.27,0
+34,72961.0,Female,Bachelor,Shanghai,11821.24,0
+26,68281.0,Male,High School,Hangzhou,11742.63,0
+35,46798.0,Male,Bachelor,Beijing,4729.6,0
+28,72360.0,Female,Master,Shanghai,14956.86,0
+44,,Male,PhD,Hangzhou,7295.78,0
+33,44943.0,Male,High School,Beijing,13433.97,1
+26,40798.0,Male,Master,Beijing,6937.53,0
+31,45462.0,Female,PhD,Hangzhou,7795.43,0
+39,44177.0,Female,PhD,Shanghai,8458.26,0
+29,52556.0,Male,Bachelor,Shenzhen,14673.06,0
+26,52408.0,Female,Bachelor,Beijing,13112.72,0
+37,50045.0,Female,Bachelor,Shenzhen,8146.45,0
+37,56554.0,Male,Master,Shanghai,12989.03,0
+29,67859.0,Female,Bachelor,Beijing,13338.29,0
+30,64243.0,Female,Bachelor,Guangzhou,11119.93,0
+37,27726.0,Female,Bachelor,Beijing,2719.34,0
+20,,Male,Master,Shanghai,2489.76,0
+20,64014.0,Female,Master,Beijing,7134.66,0
+27,29496.0,Female,High School,Beijing,8220.85,0
+32,46628.0,Male,Master,Shanghai,6241.24,0
+38,32448.0,Male,Bachelor,Beijing,9347.17,0
+49,22970.0,Male,Master,Chengdu,4209.57,1
+43,58121.0,Male,Bachelor,Beijing,12082.55,0
+33,61387.0,Female,Bachelor,Shanghai,11401.72,0
+34,41352.0,Male,PhD,Beijing,3405.14,0
+24,15000.0,Male,High School,Shanghai,2159.33,0
+34,41806.0,Female,Master,Chengdu,3126.53,0
+32,55877.0,Male,Bachelor,Beijing,11496.05,1
+38,27816.0,Female,Bachelor,Chengdu,4498.36,0
+26,52750.0,Male,Bachelor,Beijing,12897.18,0
+40,49770.0,Male,Bachelor,Shenzhen,5231.7,0
+50,58689.0,Male,Bachelor,Guangzhou,5349.0,0
+33,51793.0,Male,High School,Hangzhou,7850.94,1
+39,35403.0,Male,High School,Guangzhou,9971.13,0
+41,67948.0,Female,High School,Guangzhou,15465.34,0
+30,47622.0,Female,PhD,Beijing,7368.6,0
+37,49590.0,Male,PhD,Beijing,8892.38,0
+35,36000.0,Female,Bachelor,Chengdu,2557.92,0
+35,43350.0,Female,Master,Shanghai,12837.84,0
+27,36727.0,Female,Bachelor,Shanghai,7955.14,0
+35,47405.0,Male,Bachelor,Shenzhen,5752.64,0
+39,75675.0,Male,Master,Shanghai,14866.51,0
+49,29421.0,Male,PhD,Chengdu,2276.32,0
+44,,Female,Bachelor,Shenzhen,7518.48,0
+56,72067.0,Female,Master,Guangzhou,6752.41,0
+27,46860.0,Male,High School,Hangzhou,9934.68,0
+43,39963.0,Male,PhD,Beijing,4450.42,1
+36,65598.0,Female,High School,Shanghai,15047.55,0
+56,40915.0,Female,Bachelor,Shanghai,9991.66,0
+26,77390.0,Female,Bachelor,Beijing,16898.49,1
+26,60168.0,Female,Bachelor,Shenzhen,12251.7,0
+29,42681.0,Male,High School,Chengdu,11656.92,0
+18,82359.0,Female,PhD,Shanghai,5736.85,0
+29,40914.0,Female,High School,Shanghai,5430.46,0
+27,61131.0,Male,Bachelor,Chengdu,6851.07,0
+36,54489.0,Female,High School,Shanghai,16183.42,0
+38,69526.0,Female,Bachelor,Shanghai,10244.48,0
+53,73422.0,Male,Bachelor,Shanghai,17118.57,0
+44,50480.0,Female,Bachelor,Chengdu,11165.23,0
+29,38698.0,Female,High School,Guangzhou,3986.68,0
+26,56899.0,Female,High School,Shenzhen,6244.63,0
+39,39834.0,Male,Bachelor,Hangzhou,4792.87,0
+21,80200.0,Male,Master,Shanghai,12253.1,0
+53,52048.0,Female,Master,Shanghai,5651.44,1
+46,44520.0,Male,High School,Hangzhou,2444.72,1
+30,52770.0,Female,Bachelor,Shanghai,14239.89,0
+18,29793.0,Female,High School,Shenzhen,8681.75,0
+48,35425.0,Male,High School,Chengdu,4796.28,0
+33,68006.0,Female,Bachelor,Guangzhou,9155.42,0
+47,40146.0,Female,Bachelor,Shenzhen,2078.48,0
+19,34296.0,Male,High School,Hangzhou,7547.27,1
+29,58049.0,Female,High School,Hangzhou,14881.44,0
+35,67785.0,Female,High School,Shanghai,5873.71,1
+35,60784.0,Female,Master,Beijing,5465.49,0
+30,,Female,PhD,Shanghai,16074.0,0
+41,38648.0,Male,High School,Shenzhen,7887.0,0
+24,28672.0,Female,High School,Shanghai,1755.16,1
+33,72520.0,Female,Master,Shenzhen,14912.78,0
+36,45159.0,Female,PhD,Shanghai,5745.55,0
+40,46237.0,Female,Bachelor,Guangzhou,6574.04,0
+42,69922.0,Male,High School,Beijing,16951.39,0
+23,58343.0,Female,High School,Shenzhen,14745.25,0
+19,56838.0,Male,Bachelor,Guangzhou,8530.77,1
+47,82475.0,Male,Bachelor,Beijing,23652.86,0
+38,40347.0,Male,High School,Shanghai,6117.24,0
+27,,Female,Bachelor,Shenzhen,15529.21,0
+50,50855.0,Female,High School,Shanghai,8694.64,0
+36,54028.0,Female,Master,Beijing,14824.37,0
+46,72927.0,Female,Bachelor,Chengdu,20196.43,0
+35,57617.0,Female,High School,Shenzhen,4140.02,0
+55,58074.0,Female,Bachelor,Chengdu,16500.18,0
+52,66087.0,Male,Bachelor,Shanghai,16943.63,0
+32,44525.0,Male,PhD,Shanghai,11034.53,1
+44,37411.0,Male,Bachelor,Hangzhou,3749.62,0
+41,34327.0,Female,High School,Guangzhou,8625.68,0
+48,20504.0,Female,Master,Shenzhen,5382.98,1
+25,80843.0,Male,High School,Shanghai,9886.1,0
+41,33451.0,Male,PhD,Shanghai,9636.06,0
+45,46681.0,Female,Bachelor,Beijing,2915.93,1
+18,45847.0,Male,Bachelor,Beijing,4010.57,0
+23,54611.0,Female,High School,Beijing,10070.01,0
+18,62236.0,Female,Bachelor,Beijing,12070.56,0
+32,62907.0,Male,Master,Chengdu,13291.46,0
+42,41253.0,Male,Master,Beijing,2237.66,0
+50,47493.0,Female,High School,Shenzhen,13777.32,0
+35,54238.0,Female,High School,Hangzhou,3316.49,0
+51,,Female,Master,Guangzhou,3968.28,1
+21,74110.0,Female,PhD,Beijing,3965.15,0
+18,57364.0,Male,High School,Shenzhen,10997.52,0
+34,61023.0,Female,Bachelor,Guangzhou,17273.58,0
+38,59943.0,Female,Bachelor,Shenzhen,12976.87,0
+34,67602.0,Female,Master,Shenzhen,17283.42,0
+18,52715.0,Male,High School,Chengdu,2810.78,0
+34,30547.0,Female,High School,Guangzhou,5666.59,0
+21,55995.0,Female,Master,Shanghai,9233.06,0
+41,40229.0,Male,High School,Guangzhou,7029.7,0
+38,42070.0,Male,Bachelor,Beijing,2863.0,0
+25,58795.0,Female,Bachelor,Hangzhou,13000.09,0
+29,68574.0,Male,Bachelor,Beijing,12055.66,0
+24,50319.0,Male,Bachelor,Shanghai,12141.33,0
+34,54632.0,Male,Bachelor,Hangzhou,9359.7,1
+44,75533.0,Female,High School,Guangzhou,6597.46,0
+25,53611.0,Female,Bachelor,Shanghai,11368.98,0
+40,89025.0,Female,Master,Shanghai,8287.92,0
+29,58482.0,Male,Master,Hangzhou,15678.94,0
+27,23588.0,Female,High School,Shanghai,4794.95,1
+33,61300.0,Female,High School,Hangzhou,5474.15,0
+24,55717.0,Female,High School,Beijing,16190.5,0
+29,69346.0,Female,Bachelor,Shenzhen,12453.94,0
+23,60097.0,Male,Bachelor,Hangzhou,4100.09,0
+54,47923.0,Female,Bachelor,Beijing,9906.08,0
+35,31635.0,Male,High School,Shanghai,3584.24,0
+28,46864.0,Female,High School,Beijing,11759.27,0
+37,37242.0,Male,Bachelor,Shenzhen,9476.43,0
+33,41292.0,Male,Bachelor,Guangzhou,12170.27,0
+32,58828.0,Male,High School,Guangzhou,10322.4,0
+41,75048.0,Female,Bachelor,Beijing,12288.3,0
+42,55920.0,Male,High School,Beijing,13329.59,0
+29,32061.0,Female,Master,Beijing,2664.84,0
+29,56669.0,Male,Master,Shanghai,10581.74,0
+32,,Male,High School,Guangzhou,12676.69,0
+18,40853.0,Female,High School,Hangzhou,2956.46,1
+19,47989.0,Male,Bachelor,Shenzhen,7414.11,0
+48,50220.0,Male,High School,Shanghai,13223.99,0
+51,38226.0,Female,Bachelor,Chengdu,10093.13,1
+32,59724.0,Male,Master,Shenzhen,4467.92,0
+40,48185.0,Male,Bachelor,Chengdu,3502.1,0
+38,56292.0,Male,Master,Guangzhou,6511.51,0
+65,36687.0,Female,Bachelor,Shanghai,9857.49,0
+46,43438.0,Female,High School,Beijing,3571.72,0
+33,60835.0,Female,Master,Shenzhen,13992.0,0
+25,44407.0,Female,Bachelor,Beijing,3343.47,0
+18,75904.0,Male,Bachelor,Shanghai,15619.86,0
+37,44005.0,Male,High School,Guangzhou,6117.44,0
+27,53370.0,Female,High School,Guangzhou,13194.58,0
+20,63988.0,Male,PhD,Guangzhou,6937.75,0
+28,28724.0,Male,High School,Beijing,6026.31,0
+24,23587.0,Male,PhD,Shanghai,2569.11,0
+51,27115.0,Male,PhD,Guangzhou,6193.47,0
+43,68938.0,Female,Master,Chengdu,18504.3,1
+34,41722.0,Male,Bachelor,Shenzhen,3408.71,0
+49,88372.0,Female,Bachelor,Chengdu,23564.3,1
+35,41536.0,Male,Master,Shenzhen,8240.49,1
+26,52768.0,Female,High School,Guangzhou,4315.24,0
+50,73131.0,Male,Bachelor,Beijing,11473.19,0
+40,80091.0,Male,Bachelor,Shenzhen,7225.42,0
+24,80922.0,Female,Bachelor,Guangzhou,18214.49,0
+33,,Female,Bachelor,Guangzhou,16330.72,0
+26,65360.0,Male,Bachelor,Shanghai,4996.72,0
+21,58887.0,Male,Bachelor,Guangzhou,10395.61,0
+44,61675.0,Male,Master,Shanghai,15644.25,1
+54,41732.0,Male,High School,Guangzhou,11853.59,0
+21,37727.0,Male,PhD,Beijing,6729.72,0
+40,49949.0,Male,Bachelor,Hangzhou,14363.82,0
+28,,Male,Master,Beijing,8726.56,1
+30,43201.0,Male,Bachelor,Beijing,6417.41,0
+29,60445.0,Female,Master,Shanghai,15839.66,0
+26,64329.0,Female,High School,Shenzhen,11144.72,0
+35,51326.0,Female,Master,Shanghai,8621.52,0
+26,72162.0,Male,High School,Shanghai,12453.58,0
+37,32874.0,Male,Master,Guangzhou,8603.0,0
+34,47095.0,Female,PhD,Shanghai,12149.82,0
+32,39247.0,Male,High School,Chengdu,5921.59,0
+25,22001.0,Male,High School,Chengdu,2933.28,0
+29,48759.0,Female,Master,Guangzhou,8434.43,1
+42,48173.0,Female,High School,Shanghai,9306.69,0
+40,72701.0,Female,Master,Shenzhen,7966.89,1
+25,59462.0,Male,High School,Beijing,14775.64,0
+35,34637.0,Male,High School,Shanghai,5944.43,0
+42,77811.0,Female,PhD,Shanghai,10388.65,0
+18,,Male,Bachelor,Chengdu,5240.12,0
+40,58731.0,Female,Master,Beijing,6443.45,0
+28,46602.0,Female,Bachelor,Guangzhou,13389.7,0
+40,35608.0,Female,Bachelor,Shenzhen,4496.4,0
+27,44416.0,Male,Bachelor,Shanghai,4095.81,0
+18,66331.0,Male,Bachelor,Beijing,10955.77,0
+18,78268.0,Female,Bachelor,Chengdu,9922.19,0
+35,73148.0,Female,Bachelor,Guangzhou,4300.36,0
+37,42667.0,Female,Bachelor,Guangzhou,5580.26,0
+25,33205.0,Male,High School,Beijing,6177.03,0
+41,52113.0,Male,Master,Shanghai,9793.5,0
+18,23473.0,Female,High School,Shanghai,3266.03,0
+34,54847.0,Female,Bachelor,Beijing,8875.65,0
+22,47785.0,Female,High School,Beijing,13923.57,0
+28,43009.0,Male,Bachelor,Hangzhou,6207.8,0
+35,26079.0,Female,Master,Beijing,2987.52,0
+26,57704.0,Female,High School,Beijing,6397.46,0
+31,42009.0,Female,High School,Guangzhou,6908.01,0
+45,32451.0,Male,High School,Shenzhen,7784.35,1
+29,15000.0,Male,Bachelor,Beijing,1522.46,0
+43,49587.0,Female,Master,Guangzhou,11272.32,0
+23,76583.0,Male,High School,Beijing,4234.08,1
+40,74918.0,Male,Master,Beijing,11592.31,1
+49,43143.0,Female,Bachelor,Beijing,10525.44,0
+18,40966.0,Male,Bachelor,Hangzhou,5517.43,0
+27,57031.0,Female,PhD,Beijing,10889.17,1
+40,35024.0,Male,Bachelor,Beijing,3546.0,0
+32,54526.0,Female,Bachelor,Shanghai,12840.81,1
+38,61491.0,Female,High School,Hangzhou,3878.22,0
+28,68403.0,Male,High School,Shanghai,17999.27,0
+35,48497.0,Male,High School,Shanghai,4827.83,0
+33,46944.0,Male,High School,Beijing,12609.14,0
+46,36830.0,Male,Bachelor,Shanghai,5087.41,0
+37,37596.0,Female,Bachelor,Guangzhou,8672.3,1
+38,46602.0,Female,Bachelor,Guangzhou,6049.23,0
+30,55510.0,Male,High School,Shanghai,15347.29,0
+30,63703.0,Male,High School,Shanghai,5201.94,0
+30,37952.0,Male,Bachelor,Beijing,3591.4,0
+38,72390.0,Female,PhD,Shanghai,12542.11,0
+30,45933.0,Male,High School,Beijing,3237.57,0
+37,49679.0,Female,Master,Shenzhen,4917.97,0
+55,38791.0,Female,Bachelor,Chengdu,11091.96,0
+43,15000.0,Female,Bachelor,Chengdu,4411.84,0
+31,63260.0,Male,Bachelor,Hangzhou,9113.54,0
+47,61052.0,Female,High School,Guangzhou,17144.71,1
+30,45780.0,Male,High School,Shenzhen,8524.52,0
+18,51004.0,Male,Bachelor,Shanghai,5989.69,0
+24,57739.0,Female,Bachelor,Guangzhou,13025.9,0
+18,26561.0,Female,PhD,Shanghai,5703.32,0
+31,42064.0,Male,Bachelor,Shanghai,12504.84,0
+35,61913.0,Male,High School,Shenzhen,7198.12,0
+51,31185.0,Male,Master,Shanghai,6798.79,0
+38,54403.0,Male,High School,Shanghai,3427.71,0
+32,29651.0,Male,Bachelor,Chengdu,2324.98,0
+43,56996.0,Male,Bachelor,Beijing,2905.63,0
+18,49465.0,Male,PhD,Shanghai,14832.83,0
+37,25773.0,Female,Master,Chengdu,6457.9,0
+42,67471.0,Female,Bachelor,Guangzhou,16643.8,0
+20,38981.0,Female,Bachelor,Guangzhou,6916.46,0
+46,37846.0,Male,PhD,Beijing,4731.38,1
+38,53008.0,Female,High School,Shanghai,4654.95,1
+30,67229.0,Female,High School,Hangzhou,8146.05,0
+41,34762.0,Female,High School,Guangzhou,5005.48,0
+57,50925.0,Female,High School,Guangzhou,12175.02,0
+36,56432.0,Female,Bachelor,Beijing,10435.15,1
+37,60396.0,Female,Bachelor,Beijing,4189.73,0
+30,52646.0,Male,Bachelor,Chengdu,2869.59,0
+26,44494.0,Female,High School,Shanghai,3362.99,0
+43,37586.0,Female,Master,Guangzhou,5736.55,0
+26,51292.0,Female,Bachelor,Beijing,14530.93,1
+35,33917.0,Female,Bachelor,Shenzhen,7100.54,0
+30,15000.0,Male,Bachelor,Chengdu,3756.85,0
+39,56548.0,Male,Bachelor,Guangzhou,9420.54,0
+38,63559.0,Female,High School,Beijing,8924.73,0
+45,15000.0,Female,High School,Guangzhou,1156.5,0
+29,34854.0,Female,Master,Shenzhen,9375.14,0
+32,59287.0,Male,PhD,Shanghai,14572.15,1
+25,80862.0,Male,Bachelor,Hangzhou,7441.69,0
+30,50311.0,Female,High School,Guangzhou,8958.64,0
+38,39079.0,Female,Bachelor,Hangzhou,6715.48,1
+42,47256.0,Female,Master,Guangzhou,9747.63,0
+25,70623.0,Male,Master,Beijing,20236.79,0
+43,40310.0,Female,High School,Shanghai,7858.15,0
+48,38012.0,Male,High School,Beijing,7034.28,0
+39,42758.0,Female,Master,Chengdu,2675.83,0
+53,35700.0,Male,Bachelor,Shenzhen,2346.45,1
+27,51840.0,Male,High School,Shenzhen,5020.01,0
+22,74370.0,Female,High School,Shanghai,4322.21,0
+18,54846.0,Female,Bachelor,Beijing,12934.78,0
+49,46214.0,Male,Master,Shenzhen,10667.7,0
+41,45622.0,Female,PhD,Shanghai,3832.89,0
+34,26552.0,Male,Bachelor,Beijing,6877.49,0
+37,63246.0,Male,Bachelor,Guangzhou,5609.7,1
+23,48832.0,Male,High School,Beijing,6118.35,0
+59,47292.0,Male,Bachelor,Shanghai,5308.25,0
+36,97896.0,Female,Bachelor,Shanghai,14006.64,0
+36,54481.0,Male,Bachelor,Beijing,6192.63,0
+42,38723.0,Male,Bachelor,Other,6669.56,0
+39,43604.0,Female,High School,Beijing,6621.35,0
+37,67226.0,Male,High School,Beijing,19942.08,0
+27,51699.0,Female,Bachelor,Beijing,3307.78,0
+39,28425.0,Male,High School,Shenzhen,2431.63,0
+53,63788.0,Female,High School,Shanghai,4031.81,0
+48,39977.0,Male,PhD,Guangzhou,8253.66,0
+50,,Male,Bachelor,Beijing,4969.23,0
+29,66200.0,Male,Bachelor,Beijing,17153.08,0
+25,43290.0,Male,Master,Shanghai,7704.96,0
+33,69215.0,Male,PhD,Hangzhou,12579.96,0
+35,51017.0,Female,Bachelor,Hangzhou,9713.57,0
+45,62791.0,Female,Master,Beijing,5820.94,0
+18,57270.0,Female,Bachelor,Guangzhou,5693.93,0
+50,,Female,Bachelor,Chengdu,4838.49,0
+33,40346.0,Male,Bachelor,Shanghai,8003.6,0
+30,65449.0,Male,Bachelor,Hangzhou,6710.45,0
+24,44978.0,Male,Bachelor,Beijing,3556.99,0
+18,43945.0,Male,Bachelor,Chengdu,12855.2,1
+43,35673.0,Female,High School,Shenzhen,1979.69,0
+35,56353.0,Female,Bachelor,Chengdu,14126.25,0
+22,80937.0,Male,High School,Shenzhen,19992.15,0
+22,,Male,Bachelor,Shanghai,4224.7,1
+31,50363.0,Female,Bachelor,Chengdu,4225.79,0
+51,71183.0,Female,Master,Shanghai,6150.72,0
+32,48805.0,Male,Master,Shanghai,10949.79,1
+19,,Female,Master,Shenzhen,11964.69,0
+32,34064.0,Female,Bachelor,Shenzhen,8369.06,0
+32,56424.0,Male,Master,Chengdu,16045.31,0
+18,47192.0,Male,Bachelor,Beijing,10522.96,0
+34,64785.0,Female,High School,Shenzhen,5763.46,0
+32,67810.0,Female,High School,Shenzhen,7517.46,0
+41,88843.0,Female,High School,Beijing,23147.9,0
+53,58694.0,Male,Bachelor,Shanghai,6005.95,1
+46,54886.0,Male,Bachelor,Shanghai,3739.41,0
+32,52915.0,Female,Master,Shanghai,11949.27,0
+23,44702.0,Female,High School,Other,6733.53,0
+60,55077.0,Male,High School,Guangzhou,15422.11,0
+35,45568.0,Female,PhD,Shenzhen,9686.11,0
+35,52526.0,Female,High School,Chengdu,3813.64,0
+34,69763.0,Female,Bachelor,Shanghai,20019.48,0
+36,34901.0,Female,Bachelor,Hangzhou,4001.03,0
+33,67098.0,Female,Bachelor,Shanghai,9011.47,0
+29,69756.0,Male,High School,Hangzhou,10502.82,0
+29,48228.0,Female,High School,Beijing,3029.01,0
+34,18172.0,Male,High School,Chengdu,3164.27,0
+29,40882.0,Female,Bachelor,Beijing,3304.48,0
+27,69454.0,Male,Bachelor,Shanghai,10434.95,0
+36,49656.0,Female,High School,Shenzhen,6836.51,0
+32,,Male,Bachelor,Shanghai,8514.78,0
+50,42428.0,Male,Master,Guangzhou,10640.63,0
+18,62609.0,Male,High School,Shanghai,5531.71,0
+45,58201.0,Male,Bachelor,Shenzhen,8243.46,0
+47,46416.0,Female,Bachelor,Beijing,6653.19,0
+18,44497.0,Female,High School,Beijing,3909.18,0
+31,44123.0,Female,Bachelor,Shanghai,11013.69,1
+31,36163.0,Male,Bachelor,Shanghai,8202.02,0
+20,74230.0,Male,Master,Beijing,7244.51,0
+27,45165.0,Male,Master,Shanghai,6399.0,1
+23,68257.0,Male,Bachelor,Shanghai,5218.33,0
+52,72819.0,Female,Master,Beijing,15077.29,1
+44,64974.0,Male,Bachelor,Guangzhou,5220.2,0
+47,43525.0,Male,Bachelor,Hangzhou,12904.45,0
+42,56055.0,Male,Bachelor,Beijing,13743.03,0
+23,49637.0,Male,High School,Guangzhou,7324.42,0
+29,36444.0,Female,Master,Shenzhen,7093.5,0
+39,54865.0,Female,Bachelor,Shanghai,15243.44,0
+22,32314.0,Male,Bachelor,Shenzhen,6091.99,0
+42,67815.0,Male,PhD,Shanghai,6349.15,0
+32,43030.0,Male,High School,Guangzhou,6225.4,0
+31,53017.0,Male,Bachelor,Beijing,13826.1,0
+42,,Male,High School,Shenzhen,11449.43,0
+39,46116.0,Female,Master,Shenzhen,9808.0,0
+31,58800.0,Female,Master,Beijing,15682.28,0
+46,42876.0,Female,Bachelor,Shanghai,11726.3,0
+24,63069.0,Male,Bachelor,Chengdu,17656.05,0
+41,29810.0,Male,Bachelor,Shanghai,2197.36,0
+40,51895.0,Female,Master,Guangzhou,9654.1,0
+31,79083.0,Female,Bachelor,Chengdu,18594.58,0
+38,34995.0,Female,Bachelor,Shenzhen,8371.91,0
+22,39833.0,Male,PhD,Guangzhou,8033.48,0
+44,57708.0,Female,High School,Shenzhen,5291.64,0
+33,52693.0,Male,High School,Hangzhou,13139.27,0
+29,55259.0,Female,Bachelor,Shanghai,12711.11,1
+45,57337.0,Female,PhD,Shanghai,4101.54,0
+27,,Female,Bachelor,Shanghai,9877.49,1
+20,66645.0,Male,High School,Chengdu,6230.93,1
+19,56147.0,Female,Bachelor,Shenzhen,7544.43,0
+41,46381.0,Male,Bachelor,Beijing,2528.7,0
+22,60088.0,Male,High School,Hangzhou,9018.16,0
+52,78498.0,Male,Bachelor,Shanghai,14715.96,0
+18,48010.0,Female,PhD,Beijing,9837.04,0
+51,35382.0,Male,Bachelor,Guangzhou,7638.0,0
+37,66606.0,Male,Bachelor,Shanghai,17255.8,0
+34,48194.0,Female,Bachelor,Hangzhou,5005.7,0
+29,17409.0,Male,High School,Beijing,1394.82,0
+38,62711.0,Female,Master,Hangzhou,16485.74,0
+34,41970.0,Male,Bachelor,Guangzhou,3741.76,0
+46,48642.0,Male,Bachelor,Beijing,14285.67,0
+36,54979.0,Female,Bachelor,Chengdu,14329.43,0
+36,,Male,Bachelor,Guangzhou,9261.56,0
+31,60641.0,Male,Bachelor,Shanghai,17910.64,0
+34,43467.0,Female,High School,Shanghai,3231.52,0
+38,57696.0,Female,Master,Hangzhou,7256.22,0
+18,46106.0,Female,PhD,Shanghai,9661.79,0
+21,61082.0,Male,Bachelor,Beijing,8398.88,0
+42,59230.0,Male,PhD,Beijing,16708.38,0
+36,35968.0,Female,High School,Shanghai,2388.51,0
+33,66289.0,Female,Bachelor,Shenzhen,12419.44,0
+35,41960.0,Female,Bachelor,Shanghai,8296.19,0
+38,62120.0,Female,Bachelor,Beijing,13242.87,0
+29,55509.0,Female,Bachelor,Beijing,6323.39,0
+27,77572.0,Male,Bachelor,Shanghai,10948.64,0
+36,,Male,High School,Chengdu,12171.4,0
+25,44760.0,Female,Bachelor,Shanghai,4419.41,0
+39,49708.0,Male,High School,Other,12760.89,0
+18,45452.0,Male,Master,Shanghai,8666.05,1
+45,61999.0,Female,High School,Beijing,14913.67,1
+39,25755.0,Female,High School,Hangzhou,5882.49,0
+37,34194.0,Male,Bachelor,Shanghai,3483.61,0
+44,33982.0,Male,Bachelor,Shenzhen,6531.45,0
+51,64254.0,Male,Master,Other,17151.37,0
+45,75659.0,Female,Bachelor,Beijing,11956.32,0
+18,48433.0,Female,Bachelor,Beijing,14125.37,0
+22,47467.0,Male,Master,Shenzhen,7739.67,0
+28,51050.0,Male,Bachelor,Shanghai,4374.8,1
+35,67428.0,Female,High School,Beijing,9936.1,0
+40,36089.0,Male,Bachelor,Beijing,10390.95,0
+27,53575.0,Female,PhD,Beijing,6961.01,0
+36,64627.0,Female,Bachelor,Shenzhen,17256.99,0
+27,57516.0,Male,High School,Beijing,15547.3,0
+28,52843.0,Female,High School,Shanghai,7268.38,0
+20,65015.0,Male,High School,Guangzhou,4604.0,0
+25,15000.0,Male,Bachelor,Shanghai,3467.09,0
+21,60168.0,Female,Bachelor,Beijing,7694.17,0
+25,40188.0,Male,High School,Shenzhen,9875.43,0
+45,22540.0,Female,PhD,Beijing,3621.36,0
+25,57668.0,Female,Master,Shenzhen,9879.49,0
+61,70604.0,Male,Bachelor,Hangzhou,17261.08,1
+39,47938.0,Male,Master,Shanghai,6979.33,0
+36,64293.0,Male,High School,Guangzhou,10337.15,0
+26,74184.0,Male,Bachelor,Shanghai,10686.03,0
+42,69723.0,Male,Bachelor,Shanghai,9889.17,0
+29,74599.0,Male,Master,Hangzhou,13538.72,0
+36,61131.0,Male,Master,Hangzhou,15417.23,0
+60,51131.0,Female,High School,Shanghai,7180.94,1
+34,25970.0,Female,PhD,Guangzhou,4702.22,0
+46,46309.0,Female,High School,Chengdu,10080.63,0
+27,37351.0,Male,Master,Chengdu,4383.51,0
+34,82564.0,Male,PhD,Guangzhou,9856.55,0
+52,47361.0,Female,High School,Shanghai,13419.89,1
+28,51848.0,Male,Master,Shanghai,11970.86,1
+53,58272.0,Male,High School,Chengdu,11322.06,0
+42,50654.0,Female,Bachelor,Beijing,10735.1,1
+29,75425.0,Female,Bachelor,Guangzhou,4323.73,0
+41,40660.0,Female,Bachelor,Shanghai,8316.02,0
+44,52919.0,Male,PhD,Shanghai,9386.63,0
+41,38862.0,Female,Bachelor,Shanghai,7245.33,0
+19,30199.0,Female,Bachelor,Other,4223.51,0
+27,40823.0,Female,Master,Beijing,2872.65,0
+32,49444.0,Female,PhD,Guangzhou,4862.07,0
+34,43560.0,Female,High School,Beijing,12531.61,0
+41,39613.0,Female,PhD,Beijing,6028.1,1
+36,28905.0,Male,High School,Shanghai,4817.62,1
+21,48753.0,Female,Master,Guangzhou,3080.09,0
+38,27429.0,Female,High School,Shanghai,1629.05,0
+41,61400.0,Female,High School,Shanghai,14078.74,0
+40,51236.0,Male,Bachelor,Beijing,9454.25,0
+45,28136.0,Male,Bachelor,Shanghai,4985.04,0
+43,45361.0,Female,Bachelor,Chengdu,5025.14,0
+39,38717.0,Female,High School,Chengdu,9144.48,0
+34,54787.0,Female,Bachelor,Shanghai,5043.64,1
+18,70106.0,Female,PhD,Guangzhou,6834.19,0
+39,21872.0,Female,Bachelor,Chengdu,3612.77,0
+37,51725.0,Female,High School,Beijing,6288.21,0
+37,47598.0,Female,Bachelor,Hangzhou,5324.59,0
+22,60070.0,Female,High School,Chengdu,12693.36,0
+24,53197.0,Female,Master,Beijing,11317.29,0
+45,38720.0,Male,Master,Beijing,9917.33,0
+34,45214.0,Male,Bachelor,Chengdu,6982.27,1
+41,38059.0,Female,Bachelor,Guangzhou,2598.34,0
+35,66140.0,Male,Master,Beijing,7832.07,0
+35,50319.0,Male,Bachelor,Shanghai,14844.17,0
+44,78517.0,Male,Master,Shanghai,15629.96,0
+29,49090.0,Male,Bachelor,Shenzhen,11164.75,0
+35,39373.0,Male,Master,Shenzhen,2041.07,0
+30,27294.0,Male,Bachelor,Other,4900.68,0
+30,22952.0,Female,Bachelor,Shanghai,1362.94,1
+31,26237.0,Female,PhD,Guangzhou,5045.57,0
+37,54006.0,Male,Bachelor,Guangzhou,15132.09,0
+30,57630.0,Male,Bachelor,Shanghai,16834.0,0
+47,26282.0,Female,High School,Beijing,4865.8,0
+26,63425.0,Male,Bachelor,Chengdu,10436.66,0
+33,42754.0,Female,Bachelor,Hangzhou,12238.52,0
+30,52201.0,Female,High School,Shanghai,11400.83,0
+49,74183.0,Female,High School,Guangzhou,4912.76,0
+36,63452.0,Male,Bachelor,Beijing,10560.4,0
+45,45972.0,Female,Master,Guangzhou,5059.74,0
+20,36632.0,Male,Bachelor,Shenzhen,6134.07,0
+37,17722.0,Female,High School,Guangzhou,2904.04,0
+43,39212.0,Female,Bachelor,Other,7667.37,0
+35,46833.0,Male,High School,Guangzhou,6518.81,0
+45,35192.0,Male,Bachelor,Shanghai,3204.85,0
+29,48031.0,Male,High School,Shenzhen,8450.09,0
+49,51152.0,Female,High School,Beijing,13174.23,0
+57,46627.0,Male,High School,Shanghai,10071.57,0
+31,40249.0,Female,Bachelor,Shanghai,5417.19,0
+30,52529.0,Male,High School,Shanghai,14911.97,0
+49,56629.0,Female,Bachelor,Shenzhen,15745.8,0
+50,33644.0,Female,Bachelor,Shanghai,3443.03,0
+29,71163.0,Female,Bachelor,Shenzhen,4259.42,0
+30,48521.0,Female,Bachelor,Guangzhou,11418.31,0
+32,50282.0,Male,Master,Shanghai,12917.57,0
+21,60623.0,Male,High School,Hangzhou,17699.86,0
+25,53498.0,Female,Bachelor,Beijing,14576.02,0
+24,,Male,High School,Beijing,12868.0,0
+27,54306.0,Male,High School,Guangzhou,9911.56,0
+34,40813.0,Male,Bachelor,Shanghai,2324.72,0
+37,55422.0,Male,Bachelor,Beijing,6188.65,1
+50,32844.0,Male,Master,Guangzhou,5416.1,0
+25,51628.0,Female,Bachelor,Guangzhou,10693.5,0
+44,49501.0,Male,PhD,Shanghai,9371.18,1
+32,46878.0,Female,High School,Chengdu,11047.22,0
+34,48071.0,Male,High School,Guangzhou,5765.72,0
+41,21772.0,Female,High School,Hangzhou,4163.64,0
+23,41769.0,Male,High School,Beijing,3008.85,0
+38,51392.0,Female,Bachelor,Guangzhou,7884.37,0
+36,52397.0,Female,Bachelor,Hangzhou,12446.39,1
+39,34584.0,Male,High School,Guangzhou,7724.34,0
+37,68985.0,Female,PhD,Shenzhen,20534.12,0
+59,,Female,Master,Shanghai,4421.33,0
+28,,Female,High School,Beijing,11265.46,0
+29,56407.0,Female,High School,Shanghai,7467.31,0
+28,40306.0,Male,High School,Shanghai,6455.04,1
+29,,Female,High School,Hangzhou,20248.26,1
+28,32095.0,Male,High School,Beijing,7094.67,0
+46,63787.0,Male,Bachelor,Chengdu,17261.42,1
+49,65008.0,Female,High School,Chengdu,6557.86,0
+29,39940.0,Male,Bachelor,Beijing,10717.51,0
+26,70886.0,Female,PhD,Shanghai,4603.38,0
+39,46249.0,Female,Bachelor,Hangzhou,12586.66,0
+29,54330.0,Female,PhD,Chengdu,7186.14,0
+41,53904.0,Female,High School,Shanghai,6934.58,0
+37,47985.0,Male,Bachelor,Shanghai,8542.39,0
+19,62162.0,Male,Bachelor,Guangzhou,17726.9,0
+50,61902.0,Male,High School,Shenzhen,3834.54,0
+52,23772.0,Male,High School,Shanghai,3281.91,0
+28,69565.0,Male,Bachelor,Shenzhen,18375.11,0
+31,25062.0,Male,Bachelor,Beijing,3734.58,0
+37,65488.0,Female,Bachelor,Beijing,6535.0,0
+38,66900.0,Female,Bachelor,Shanghai,10449.68,0
+41,33635.0,Male,Bachelor,Shanghai,4923.76,0
+55,43837.0,Female,High School,Shanghai,12224.13,0
+33,33414.0,Male,Bachelor,Shanghai,8035.52,0
+27,46776.0,Male,High School,Shanghai,8245.62,0
+21,45379.0,Female,High School,Beijing,13481.77,0
+27,61694.0,Female,PhD,Shanghai,10260.91,0
+34,69654.0,Female,Bachelor,Chengdu,4496.82,0
+52,70935.0,Male,Master,Shanghai,8197.86,0
+29,41567.0,Female,Bachelor,Shanghai,6609.89,0
+37,46861.0,Female,Bachelor,Guangzhou,4181.2,0
+34,24748.0,Female,High School,Other,7099.99,0
+46,37911.0,Female,High School,Beijing,9163.55,1
+60,64472.0,Female,High School,Shenzhen,7547.85,0
+29,74233.0,Female,Master,Shenzhen,14675.95,0
+30,31484.0,Female,Bachelor,Guangzhou,7252.73,0
+45,41113.0,Female,Bachelor,Beijing,11730.35,0
+41,49603.0,Female,Bachelor,Shenzhen,13413.09,0
+53,54202.0,Male,PhD,Beijing,9691.21,0
+40,37855.0,Female,High School,Guangzhou,9223.87,1
+31,56360.0,Male,High School,Shenzhen,10738.62,0
+40,42892.0,Male,Bachelor,Beijing,8071.24,0
+46,49783.0,Female,Master,Hangzhou,3917.2,0
+43,,Female,PhD,Beijing,4744.81,0
+40,50096.0,Female,High School,Hangzhou,9136.68,0
+45,43454.0,Male,Master,Shanghai,5093.48,0
+46,48355.0,Female,Master,Beijing,2672.06,0
+48,48674.0,Male,High School,Beijing,11229.57,0
+41,44449.0,Female,Bachelor,Chengdu,2583.45,0
+33,46118.0,Female,Bachelor,Beijing,9169.14,0
+36,,Female,PhD,Beijing,13671.2,0
+47,58413.0,Female,High School,Shanghai,17068.49,0
+26,45567.0,Female,Master,Guangzhou,7794.39,1
+38,60454.0,Female,Bachelor,Guangzhou,3983.94,0
+31,44992.0,Male,Master,Beijing,8454.99,0
+35,67596.0,Male,Bachelor,Shanghai,17593.48,0
+47,55544.0,Female,Bachelor,Beijing,16619.45,0
+36,48390.0,Female,Master,Beijing,7625.58,0
+35,56715.0,Male,Master,Shanghai,7377.19,0
+21,26436.0,Female,Master,Shenzhen,7313.87,1
+42,33098.0,Male,High School,Beijing,3237.33,0
+41,32091.0,Female,Bachelor,Shanghai,6541.98,0
+56,52144.0,Female,High School,Shanghai,7896.09,0
+31,75987.0,Female,Bachelor,Chengdu,4579.78,1
+37,83469.0,Female,Bachelor,Chengdu,11420.41,0
+37,59570.0,Male,Bachelor,Hangzhou,6928.42,1
+50,,Male,Bachelor,Beijing,12740.22,1
+34,22984.0,Female,PhD,Beijing,6600.95,0
+37,41859.0,Female,High School,Shanghai,4898.0,0
+41,38183.0,Male,Bachelor,Shanghai,9655.2,1
+36,40687.0,Female,Bachelor,Guangzhou,2597.46,0
+30,47477.0,Male,High School,Shenzhen,8760.94,0
+36,42918.0,Female,High School,Hangzhou,2902.87,0
+45,20310.0,Female,PhD,Hangzhou,5758.05,0
+24,61218.0,Male,Master,Shanghai,14789.52,0
+36,33908.0,Male,PhD,Shenzhen,7272.84,0
+27,53588.0,Female,PhD,Shanghai,13717.14,0
+46,81111.0,Female,High School,Beijing,17185.79,0
+19,36209.0,Female,Bachelor,Shenzhen,10581.58,0
+29,15000.0,Female,Bachelor,Beijing,3427.34,1
+38,45709.0,Female,Bachelor,Shanghai,12851.76,0
+50,66514.0,Female,Bachelor,Shanghai,11924.83,0
+34,79375.0,Female,Bachelor,Shenzhen,6291.75,0
+29,31556.0,Male,Bachelor,Shenzhen,5744.59,0
+53,57450.0,Male,Bachelor,Shanghai,4694.71,0
+20,43020.0,Male,High School,Hangzhou,8523.27,0
+18,48410.0,Female,Bachelor,Shanghai,8259.87,0
+39,89665.0,Male,Bachelor,Shanghai,18439.06,1
+29,27455.0,Female,Bachelor,Shenzhen,1441.71,1
+24,53806.0,Female,High School,Shenzhen,5311.2,0
+42,57015.0,Female,Master,Other,9854.05,0
+37,,Male,High School,Beijing,19065.57,0
+29,51469.0,Male,Bachelor,Shenzhen,7509.44,0
+22,54620.0,Male,Master,Guangzhou,8525.8,0
+43,44125.0,Male,Bachelor,Chengdu,10090.24,0
+41,54036.0,Male,High School,Beijing,10858.44,0
+34,,Female,Bachelor,Shenzhen,5594.46,0
+53,59323.0,Female,Bachelor,Guangzhou,9058.87,0
+24,44455.0,Female,Master,Shanghai,4642.21,1
+19,55656.0,Female,Master,Shanghai,16224.02,0
+28,49561.0,Male,Bachelor,Shanghai,4096.64,1
+34,66890.0,Female,Bachelor,Guangzhou,9562.54,1
+37,49229.0,Female,High School,Hangzhou,2779.46,0
+32,23404.0,Male,High School,Guangzhou,2467.83,0
+38,68928.0,Female,Bachelor,Guangzhou,16895.48,0
+22,36414.0,Male,Bachelor,Guangzhou,3652.1,0
+49,40193.0,Female,Bachelor,Beijing,2814.15,0
+34,41065.0,Female,High School,Beijing,6924.1,0
+46,70616.0,Male,High School,Shanghai,3706.8,1
+38,17964.0,Female,Bachelor,Shanghai,1278.88,0
+39,97066.0,Female,High School,Beijing,24451.55,0
+40,65840.0,Female,Master,Guangzhou,15990.45,0
+39,53348.0,Male,High School,Shanghai,14872.61,0
+41,49176.0,Female,Bachelor,Shanghai,12964.21,1
+48,54283.0,Male,PhD,Shanghai,11985.35,0
+36,57816.0,Male,High School,Beijing,3647.22,0
+42,59678.0,Male,Bachelor,Chengdu,14663.61,0
+34,58334.0,Female,High School,Hangzhou,15247.21,0
+49,51343.0,Female,Bachelor,Shenzhen,12823.97,0
+28,47039.0,Female,Bachelor,Beijing,8331.54,0
+53,47730.0,Female,Bachelor,Shenzhen,5165.6,1
+34,47076.0,Male,Bachelor,Hangzhou,12302.49,1
+20,67006.0,Male,Master,Shenzhen,15531.37,1
+36,58903.0,Male,High School,Beijing,17387.59,0
+28,15000.0,Male,High School,Guangzhou,1333.85,0
+43,59838.0,Male,Master,Hangzhou,6367.73,0
+28,52921.0,Male,Bachelor,Guangzhou,5448.19,0
+30,49719.0,Male,Master,Guangzhou,12337.02,0
+18,44172.0,Male,Bachelor,Shanghai,4272.62,0
+30,66861.0,Male,Master,Guangzhou,4457.29,0
+18,64212.0,Male,Bachelor,Beijing,19240.5,0
+19,38406.0,Female,Master,Guangzhou,2158.58,0
+42,56105.0,Female,PhD,Beijing,14520.59,0
+42,35425.0,Female,Bachelor,Shanghai,5007.03,0
+39,29305.0,Male,High School,Shanghai,7631.14,0
+25,40599.0,Male,High School,Guangzhou,7659.21,1
+34,62935.0,Female,High School,Beijing,17332.79,0
+34,64296.0,Male,High School,Shenzhen,18102.43,0
+23,57696.0,Male,Bachelor,Shenzhen,3016.03,0
+50,60876.0,Male,Bachelor,Beijing,4191.5,0
+43,57742.0,Male,Bachelor,Beijing,6501.15,0
+32,40377.0,Male,Bachelor,Beijing,8775.09,0
+35,56478.0,Male,Bachelor,Hangzhou,15365.86,1
+37,,Female,High School,Guangzhou,10230.09,0
+18,61314.0,Male,High School,Shanghai,12369.69,1
+32,67833.0,Male,High School,Beijing,6588.28,0
+28,60624.0,Female,Bachelor,Guangzhou,15231.28,0
+24,55271.0,Male,High School,Hangzhou,16129.85,0
+32,66052.0,Male,High School,Hangzhou,7737.97,0
+52,49602.0,Female,Bachelor,Guangzhou,8616.19,0
+41,36771.0,Male,Master,Beijing,2630.19,0
+29,47553.0,Male,High School,Beijing,9024.81,0
+40,,Male,Bachelor,Beijing,6821.57,0

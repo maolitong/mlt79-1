@@ -1,0 +1,185 @@
+{
+  "columns": [
+    {
+      "name": "age",
+      "column_type": "numeric",
+      "nullable": false,
+      "missing_ratio": 0.0,
+      "n_unique": 47,
+      "stats": {
+        "mean": 34.817,
+        "std": 9.480262991414657,
+        "min": 18.0,
+        "max": 70.0,
+        "median": 35.0,
+        "skewness": 0.2760879589818492,
+        "kurtosis": -0.23611645742715748,
+        "quantiles": {
+          "0.25": 28.0,
+          "0.5": 35.0,
+          "0.75": 41.0,
+          "0.9": 48.0,
+          "0.95": 51.0,
+          "0.99": 58.00999999999999
+        }
+      }
+    },
+    {
+      "name": "income",
+      "column_type": "numeric",
+      "nullable": true,
+      "missing_ratio": 0.046,
+      "n_unique": 936,
+      "stats": {
+        "mean": 51010.60587002096,
+        "std": 14744.521037710483,
+        "min": 15000.0,
+        "max": 97896.0,
+        "median": 50755.5,
+        "skewness": 0.04722155321150816,
+        "kurtosis": -0.11308554647357028,
+        "quantiles": {
+          "0.25": 40890.0,
+          "0.5": 50755.5,
+          "0.75": 60636.75,
+          "0.9": 69874.3,
+          "0.95": 75316.44999999998,
+          "0.99": 84563.75000000001
+        }
+      }
+    },
+    {
+      "name": "gender",
+      "column_type": "categorical",
+      "nullable": false,
+      "missing_ratio": 0.0,
+      "n_unique": 2,
+      "stats": {
+        "categories": [
+          "Female",
+          "Male"
+        ],
+        "probabilities": [
+          0.503,
+          0.497
+        ],
+        "mode": "Female",
+        "mode_frequency": 0.503
+      }
+    },
+    {
+      "name": "education_level",
+      "column_type": "categorical",
+      "nullable": false,
+      "missing_ratio": 0.0,
+      "n_unique": 4,
+      "stats": {
+        "categories": [
+          "Bachelor",
+          "High School",
+          "Master",
+          "PhD"
+        ],
+        "probabilities": [
+          0.431,
+          0.309,
+          0.172,
+          0.088
+        ],
+        "mode": "Bachelor",
+        "mode_frequency": 0.431
+      }
+    },
+    {
+      "name": "city",
+      "column_type": "categorical",
+      "nullable": false,
+      "missing_ratio": 0.0,
+      "n_unique": 7,
+      "stats": {
+        "categories": [
+          "Shanghai",
+          "Beijing",
+          "Guangzhou",
+          "Shenzhen",
+          "Hangzhou",
+          "Chengdu",
+          "Other"
+        ],
+        "probabilities": [
+          0.263,
+          0.249,
+          0.145,
+          0.14,
+          0.1,
+          0.086,
+          0.017
+        ],
+        "mode": "Shanghai",
+        "mode_frequency": 0.263
+      }
+    },
+    {
+      "name": "purchase_amount",
+      "column_type": "numeric",
+      "nullable": false,
+      "missing_ratio": 0.0,
+      "n_unique": 1000,
+      "stats": {
+        "mean": 8924.2846,
+        "std": 4601.068303580773,
+        "min": 1156.5,
+        "max": 24803.59,
+        "median": 8286.82,
+        "skewness": 0.5790895974138182,
+        "kurtosis": -0.24928728027730784,
+        "quantiles": {
+          "0.25": 5080.4925,
+          "0.5": 8286.82,
+          "0.75": 12088.91,
+          "0.9": 15529.426,
+          "0.95": 17255.8595,
+          "0.99": 20251.118599999994
+        }
+      }
+    },
+    {
+      "name": "is_churned",
+      "column_type": "boolean",
+      "nullable": false,
+      "missing_ratio": 0.0,
+      "n_unique": 2,
+      "stats": {
+        "categories": [
+          "0",
+          "1"
+        ],
+        "probabilities": [
+          0.863,
+          0.137
+        ],
+        "mode": "0",
+        "mode_frequency": 0.863
+      }
+    }
+  ],
+  "row_count": 1000,
+  "col_count": 7,
+  "correlation_matrix": {
+    "age": {
+      "age": 1.0,
+      "income": -0.0398497099261571,
+      "purchase_amount": -0.011457585980755707
+    },
+    "income": {
+      "age": -0.0398497099261571,
+      "income": 1.0,
+      "purchase_amount": 0.5261663149964322
+    },
+    "purchase_amount": {
+      "age": -0.011457585980755707,
+      "income": 0.5261663149964322,
+      "purchase_amount": 1.0
+    }
+  }
+}

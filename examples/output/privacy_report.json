@@ -1,0 +1,64 @@
+{
+  "overall_risk_score": 0.5,
+  "attacks": {
+    "membership_inference": {
+      "attack_name": "membership_inference",
+      "metrics": {
+        "accuracy": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "roc_auc": 0.4917888888888889,
+        "attack_advantage": 0.0,
+        "random_baseline": 0.5
+      },
+      "risk_level": "low",
+      "description": "成员推断攻击：试图判断某条数据是否在合成模型的训练集中。攻击优势越接近0表示隐私保护越好。",
+      "details": {
+        "target_column": "is_churned",
+        "n_in_distribution": 700,
+        "n_out_distribution": 1000
+      }
+    },
+    "reconstruction": {
+      "attack_name": "reconstruction",
+      "metrics": {
+        "reconstruction_accuracy": 0.8333333333333334,
+        "random_baseline": 0.5,
+        "is_classification": true
+      },
+      "risk_level": "high",
+      "description": "重构攻击（分类）：从已知属性推断目标敏感属性。准确率越接近随机基线表示隐私保护越好。",
+      "details": {
+        "target_column": "is_churned",
+        "known_columns": [
+          "age",
+          "income",
+          "gender"
+        ],
+        "n_known_columns": 3
+      }
+    },
+    "attribute_inference": {
+      "attack_name": "attribute_inference",
+      "metrics": {
+        "accuracy_synth_model": 0.859,
+        "accuracy_orig_model": 1.0,
+        "utility_drop": 0.14100000000000001,
+        "is_classification": true
+      },
+      "risk_level": "medium",
+      "description": "属性推断攻击：利用合成数据训练模型推断原始数据的敏感属性。比较合成数据模型和原始数据模型在原始数据上的性能差异。",
+      "details": {
+        "target_column": "is_churned",
+        "feature_columns": [
+          "age",
+          "income",
+          "gender",
+          "education_level",
+          "city",
+          "purchase_amount"
+        ]
+      }
+    }
+  }
+}

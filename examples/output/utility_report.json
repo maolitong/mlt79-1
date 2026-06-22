@@ -1,0 +1,126 @@
+{
+  "overall_utility_score": 0.9760354315438218,
+  "statistical_similarity": {
+    "column_scores": {
+      "age": {
+        "mean_similarity": 0.9904644282992605,
+        "std_similarity": 0.9489580657284293,
+        "ks_similarity": 0.972,
+        "overall": 0.9704741646758966
+      },
+      "income": {
+        "mean_similarity": 0.984093816605827,
+        "std_similarity": 0.961028544828608,
+        "ks_similarity": 0.9585695939938753,
+        "overall": 0.9678973184761034
+      },
+      "gender": {
+        "distribution_similarity": 0.995,
+        "uniqueness_similarity": 1.0,
+        "overall": 0.9975
+      },
+      "education_level": {
+        "distribution_similarity": 0.981,
+        "uniqueness_similarity": 1.0,
+        "overall": 0.9904999999999999
+      },
+      "city": {
+        "distribution_similarity": 0.977,
+        "uniqueness_similarity": 1.0,
+        "overall": 0.9884999999999999
+      },
+      "purchase_amount": {
+        "mean_similarity": 0.9711930727824039,
+        "std_similarity": 0.9713527361280688,
+        "ks_similarity": 0.916,
+        "overall": 0.9528486029701576
+      },
+      "is_churned": {
+        "mean_similarity": 0.9343065741382064,
+        "std_similarity": 0.9730727423148886,
+        "ks_similarity": 0.991,
+        "overall": 0.9661264388176983
+      }
+    },
+    "correlation_similarity": 0.9797593512953946,
+    "n_columns_compared": 7,
+    "overall_similarity": 0.977312457882604
+  },
+  "ml_task_results": [
+    {
+      "task_name": "classification_gender",
+      "target_column": "gender",
+      "is_classification": true,
+      "model_used": "RandomForestClassifier",
+      "metrics_original": {
+        "accuracy": 0.5052264808362369,
+        "f1_macro": 0.5034844054580897,
+        "precision_macro": 0.5043911294279266,
+        "recall_macro": 0.5043476148839017,
+        "roc_auc": 0.4686923151656466
+      },
+      "metrics_synthetic": {
+        "accuracy": 0.49477351916376305,
+        "f1_macro": 0.49121562969936305,
+        "precision_macro": 0.4933184302036761,
+        "recall_macro": 0.4934664334984942,
+        "roc_auc": 0.4923248809870786
+      },
+      "metric_differences": {
+        "accuracy": -0.010452961672473837,
+        "f1_macro": -0.012268775758726647,
+        "precision_macro": -0.011072699224250526,
+        "recall_macro": -0.010881181385407501,
+        "roc_auc": 0.023632565821432028
+      }
+    },
+    {
+      "task_name": "classification_education_level",
+      "target_column": "education_level",
+      "is_classification": true,
+      "model_used": "RandomForestClassifier",
+      "metrics_original": {
+        "accuracy": 0.3797909407665505,
+        "f1_macro": 0.24984926476594926,
+        "precision_macro": 0.26413117663117663,
+        "recall_macro": 0.26001020408163267
+      },
+      "metrics_synthetic": {
+        "accuracy": 0.4181184668989547,
+        "f1_macro": 0.2823665732444561,
+        "precision_macro": 0.3010534492389331,
+        "recall_macro": 0.29146382189239334
+      },
+      "metric_differences": {
+        "accuracy": 0.0383275261324042,
+        "f1_macro": 0.03251730847850681,
+        "precision_macro": 0.03692227260775649,
+        "recall_macro": 0.03145361781076067
+      }
+    },
+    {
+      "task_name": "classification_city",
+      "target_column": "city",
+      "is_classification": true,
+      "model_used": "RandomForestClassifier",
+      "metrics_original": {
+        "accuracy": 0.23693379790940766,
+        "f1_macro": 0.14344221750272115,
+        "precision_macro": 0.1406540277558549,
+        "recall_macro": 0.153344876970752
+      },
+      "metrics_synthetic": {
+        "accuracy": 0.21254355400696864,
+        "f1_macro": 0.12646545233237744,
+        "precision_macro": 0.12471315617383034,
+        "recall_macro": 0.13691093497290024
+      },
+      "metric_differences": {
+        "accuracy": -0.02439024390243902,
+        "f1_macro": -0.016976765170343716,
+        "precision_macro": -0.01594087158202455,
+        "recall_macro": -0.016433941997851753
+      }
+    }
+  ]
+}
